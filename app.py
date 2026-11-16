@@ -24,7 +24,7 @@ st.write(
 # 2. MODEL CONFIGURATION
 # ==========================================
 
-MODEL_PATH = "model/best.pt"
+MODEL_PATH = "best.pt"
 
 
 @st.cache_resource
